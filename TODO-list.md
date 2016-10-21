@@ -1,6 +1,6 @@
 ## First milestone:
-* [ ]  create a project in a Github repository that is publicly accessible (for read) choose a short and descriptive name
-* [ ]  create some project wiki to publish other information for your project
+* [x]  create a project in a Github repository that is publicly accessible (for read) choose a short and descriptive name
+* [x]  create some project wiki to publish other information for your project
 * [ ]  on the project wiki there will be a project description, a use case diagram and a class diagram for entity classes
 * [ ]  there will be at least two user roles in the use case diagram
 * [ ]  associations between entities will be present in the class diagram
