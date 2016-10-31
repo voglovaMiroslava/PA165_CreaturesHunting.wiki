@@ -7,7 +7,7 @@ After a nuclear disaster there are a lot of mutans, zombies and other creatures 
 [![Build Status](https://travis-ci.org/voglovaMiroslava/PA165_CreaturesHunting.svg?branch=master)](https://travis-ci.org/voglovaMiroslava/PA165_CreaturesHunting)
 
 ## Class diagram for entities
-![Entity Classes](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/EntityClasses.png)
+![Entity Classes](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/charts/EntityClasses.png)
 
 ## Use case diagram
-![Use case](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/HunterUseCase.png)
+![Use case](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/charts/HunterUseCase.png)
