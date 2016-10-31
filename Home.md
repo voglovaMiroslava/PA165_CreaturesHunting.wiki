@@ -10,4 +10,4 @@ After a nuclear disaster there are a lot of mutans, zombies and other creatures 
 ![Entity Classes](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/EntityClasses.png)
 
 ## Use case diagram
-![Use case](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/HunterUseCase.jpg)
+![Use case](https://github.com/voglovaMiroslava/PA165_CreaturesHunting/blob/master/HunterUseCase.png)
