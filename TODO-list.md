@@ -1,7 +1,11 @@
 ## Second milestone:
 * [ ]  Implement Facade layer interfaces and implementations.
 * [ ]  Everything that should happen in the system must be available through Facade layer interfaces (create entities, deleting them etc);
-* [ ]  You must have at least 2 non-trivial business functions on Service Layer (the example project contains several of them). Service layer is not always just a place to delegate to DAO;
+* [ ]  You must have at least 2 non-trivial business functions on Service Layer (the example project contains several of them). Service layer is not always just a place to delegate to DAO.  
+          Could it be:  
+1. find all locations with specific type of monster or without/with monsters  
+2. add/remove type from monster
+3. add/remove effective against type from weapon
 * [ ]  All the classes must be wired via dependency injection. Your service objects should obtain an instance of the EntityManager that way;
 * [ ]  All the facade interfaces must not reference entities, but Transfer Objects only;
 * [ ]  All service interfaces must reference only entities, not Data Transfer Objects;
