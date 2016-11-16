@@ -17,7 +17,15 @@ Business logika by melo byt neco sloziteho k vypocitani/provedeni nic co by mohl
 * [ ]  Implement simple unit tests for facade layer. Just one simple test per method is enough. This is mainly so that it’s easy to verify the Facade layer works;
 * [ ]  There must be extensive unit tests for the service layer (particularly for your 2 business functions) and all the tests of service layer must use Mock DAO objects;
 
-
+## What could be change (from review notes)
+* [ ]  nenechavat zakomentovane kody
+* [ ]  sjednotit coding style pro sql dotazy, sjednotit psani zavorek u podminek 
+* [ ]  ve vsech tridach testovat stejne na null
+* [ ]  nepsat u interface public
+* [ ]  nemuseli bychom mychat uuid + generated Long
+* [ ]  odstranit nedosazitelne casti codu (assert v LocationDaoImpl shouldFindByNullId test )
+* [ ]  nepouzivat setId()
+* [ ]  nemichat public a private autowired zavislosti
 
 
 ## First milestone:
