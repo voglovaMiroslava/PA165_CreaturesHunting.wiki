@@ -1,8 +1,8 @@
 ## Third Milestone
 
 #### User interface     
-* [ ] To start the web application you have to configure maven plugin (tomcat7 or jetty). It is very important that it’s super easy to start the web application from command line. So for example using tomcat7 plugin, the following sequence of commands should start the web application: “mvn clean install && cd web && mvn tomcat7:run”
-* [ ] The web application must be available on the following HTTP context http://localhost:8080/pa165
+* [ ] To start the web application you have to configure maven plugin (tomcat7 or jetty). It is very important that it’s super easy to start the web application from command line. So for example using tomcat7 plugin, the following sequence of commands should start the web application: `mvn clean install && cd web && mvn tomcat7:run`
+* [ ] The web application must be available on the following HTTP context `http://localhost:8080/pa165`
 * [ ] Your application should use in-memory database. This means that after application restart (killing web container and starting it again with mvn tomcat7:run) the data may be reset.
 * [ ] Implement the user interface using Spring MVC or Angular JS. 
 * [ ] The user interface should allow to carry out all business functions of your system.
@@ -16,7 +16,7 @@
 * [ ] Your application should have a basic REST interface.
 * [ ] At least one entity and operations on that entity must be exposed.
 * [ ] This is mainly to demonstrate you can implement this, it’s not necessary to have all application functions accessible through this interface.
-* [ ] The REST must be accessible at http://localhost:8080/pa165/rest it is not required to have the interface secured.
+* [ ] The REST must be accessible at `http://localhost:8080/pa165/rest` it is not required to have the interface secured.
 * [ ] You should include a README file with instructions how to test the REST interface (e.g. CURL commands for command line).  
 
 #### Security
